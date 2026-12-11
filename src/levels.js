@@ -1,7 +1,7 @@
 // Gameplay & level preset constants (preserve exported names)
 export const GAME_CONFIG = {
-  arenaRadius: 390,
-  playerSpeed: 5.6,
+  arenaRadius: 405,
+  playerSpeed: 5.8,
   tickMs: 16,
 };
 
@@ -12,4 +12,5 @@ export const LEVELS = [
   { id: 4, name: 'Neon Surge', orbs: 20, orbSpeed: 4.2, spawnRate: 1.85 },
   { id: 5, name: 'Ion Cascade', orbs: 24, orbSpeed: 4.6, spawnRate: 2.0 },
   { id: 6, name: 'Photon Storm', orbs: 28, orbSpeed: 4.9, spawnRate: 2.15 },
+  { id: 7, name: 'Grid Apex', orbs: 32, orbSpeed: 5.2, spawnRate: 2.3 },
 ];
